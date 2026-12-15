@@ -11,7 +11,7 @@
 
 - 👨‍💻 Check out more about my work on [LinkedIn](https://linkedin.com/in/aholake)
 
-- 📫 How to reach me: **nluit.tanloc@gmail.com**
+- 📫 How to reach me: **vtloc.86@gmail.com**
 
 - ⚡ Fun fact: **I'm a funny guy**
 
