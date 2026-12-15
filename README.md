@@ -9,6 +9,8 @@
 
 - ✨ I love **vibe coding** — building software with creativity and flow
 
+- 🔬 Passionate about **technology, AI, and science** — always curious about the **how** and **why** behind things
+
 - 👨‍💻 Check out more about my work on [LinkedIn](https://linkedin.com/in/aholake)
 
 - 📫 How to reach me: **vtloc.86@gmail.com**
