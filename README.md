@@ -1,23 +1,19 @@
 <h1 align="center">Hi 👋, I'm Loc Vo</h1>
-<h3 align="center">A software engineer with passion of creativity</h3>
+<h3 align="center">Senior Software Engineer at Axon Enterprise | Vibe Coding Enthusiast</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=aholake&label=Profile%20views&color=0e75b6&style=flat" alt="aholake" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=aholake" alt="aholake" /></a> </p>
 
-- 🔭 I’m currently working on **AI Medicine Healthcare System**
+- 💼 Working as a **Senior Software Engineer** at **Axon Enterprise**
 
-- 🌱 I’m currently learning **DevOps**
+- ✨ I love **vibe coding** — building software with creativity and flow
 
-- 👨‍💻 All of my projects are available at [https://linkedin.com/aholake](https://linkedin.com/aholake)
+- 👨‍💻 Check out more about my work on [LinkedIn](https://linkedin.com/in/aholake)
 
-- 📝 I regulary write articles on [...update soon](...update soon)
+- 📫 How to reach me: **nluit.tanloc@gmail.com**
 
-- 💬 Ask me about **coding skills**
-
-- 📫 How to reach me **nluit.tanloc@gmail.com**
-
-- ⚡ Fun fact **I'm a funny guy**
+- ⚡ Fun fact: **I'm a funny guy**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
