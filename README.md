@@ -1,27 +1,56 @@
-<h1 align="center">Hi 👋, I'm Loc Vo</h1>
-<h3 align="center">Senior Software Engineer at Axon Enterprise | Vibe Coding Enthusiast</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=aholake&label=Profile%20views&color=0e75b6&style=flat" alt="aholake" /> </p>
+<h1>Hi 👋, I'm Loc Vo</h1>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy-unserori.vercel.app/?username=aholake" alt="aholake" /></a> </p>
+<p><strong>Senior Software Engineer @ Axon Enterprise</strong> · Vibe Coding · Tech, AI &amp; Science</p>
 
-- 💼 Working as a **Senior Software Engineer** at **Axon Enterprise**
-
-- ✨ I love **vibe coding** — building software with creativity and flow
-
-- 🔬 Passionate about **technology, AI, and science** — always curious about the **how** and **why** behind things
-
-- 👨‍💻 Check out more about my work on [LinkedIn](https://linkedin.com/in/aholake)
-
-- 📫 How to reach me: **vtloc.86@gmail.com**
-
-- ⚡ Fun fact: **I'm a funny guy**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://dev.to/aholake" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/dev-dot-to.svg" alt="aholake" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/aholake" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg" alt="aholake" height="30" width="40" /></a>
+<p>
+  <a href="https://linkedin.com/in/aholake" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzYTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yaDE0bS0uNSAxNS41di01LjNhMy4yNiAzLjI2IDAgMCAwLTMuMjYtMy4yNmMtLjg1IDAtMS44NC41Mi0yLjI4IDEuM3YtMS4xMWgtMi43OXY4LjM3aDIuNzl2LTQuOTNjMC0uNzcuNjItMS40IDEuMzktMS40YTEuNCAxLjQgMCAwIDEgMS40IDEuNHY0LjkzaDIuNzVNNi44OCA4LjU2YTEuNjggMS42OCAwIDAgMCAxLjY4LTEuNjhjMC0uOTMtLjc1LTEuNjktMS42OC0xLjY5YTEuNjkgMS42OSAwIDAgMC0xLjY5IDEuNjljMCAuOTMuNzYgMS42OCAxLjY5IDEuNjhtMS4zOSA5Ljk0di04LjM3SDUuNXY4LjM3aDIuNzd6Ii8%2BPC9zdmc%2B" alt="LinkedIn" />
+  </a>
+  <a href="https://dev.to/aholake" target="_blank">
+    <img src="https://img.shields.io/badge/dev.to-0A0A0A?style=flat-square&logo=devdotto&logoColor=white" alt="dev.to" />
+  </a>
+  <a href="mailto:vtloc.86@gmail.com">
+    <img src="https://img.shields.io/badge/vtloc.86%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=aholake&label=Views&color=0e75b6&style=flat-square" alt="Profile Views" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original-wordmark.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://www.elastic.co/kibana" target="_blank"> <img src="https://www.vectorlogo.zone/logos/elasticco_kibana/elasticco_kibana-icon.svg" alt="kibana" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.rabbitmq.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg" alt="rabbitMQ" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://vuetifyjs.com/en/" target="_blank"> <img src="https://bestofjs.org/logos/vuetify.svg" alt="vuetify" width="40" height="40"/> </a> <a href="https://webpack.js.org" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/webpack/webpack-original.svg" alt="webpack" width="40" height="40"/> </a> </p>
+</div>
+
+---
+
+### 🧩 About Me
+
+| 💼 Currently | 🔬 Curious About |
+| :--- | :--- |
+| **Senior Software Engineer** at **Axon Enterprise** | **Technology, AI & Science** — always digging into the *how* and *why* |
+| 📍 Based in **Ho Chi Minh City** | ✨ **Vibe coding** — building software with creativity and flow |
+| ⚡ Fun fact: **I'm a funny guy** | 📫 Say hi at **vtloc.86@gmail.com** |
+
+---
+
+### 🛠️ Tech Stack
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,postgres,mysql,mongodb,redis,rabbitmq,elasticsearch,docker,linux,git,jenkins,postman,js,react,html,bootstrap,vuetify,webpack,arduino&perline=10&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,spring,postgres,mysql,mongodb,redis,rabbitmq,elasticsearch,docker,linux,git,jenkins,postman,js,react,html,bootstrap,vuetify,webpack,arduino&perline=10&theme=light" />
+    <img alt="Languages and Tools" src="https://skillicons.dev/icons?i=java,spring,postgres,mysql,mongodb,redis,rabbitmq,elasticsearch,docker,linux,git,jenkins,postman,js,react,html,bootstrap,vuetify,webpack,arduino&perline=10&theme=dark" />
+  </picture>
+</div>
+
+---
+
+### 🏆 GitHub Trophies
+
+<div align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-trophy-unserori.vercel.app/?username=aholake&theme=onedark&no-bg=true&no-frame=true&row=1&column=6" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy-unserori.vercel.app/?username=aholake&theme=flat&no-bg=true&no-frame=true&row=1&column=6" />
+      <img alt="GitHub Trophies" src="https://github-profile-trophy-unserori.vercel.app/?username=aholake&theme=onedark&no-bg=true&no-frame=true&row=1&column=6" />
+    </picture>
+  </a>
+</div>
